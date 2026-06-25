@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+s3fs
+boto3
+python-dotenv
+pyarrow
+fastparquet
+thefuzz
+python-Levenshtein
