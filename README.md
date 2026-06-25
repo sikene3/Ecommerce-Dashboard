@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/96323c0f-8417-44c0-89ee-36db84c37c2b
+
 # E-Commerce Data Lakehouse & Competitor Price Intelligence (Amazon vs. Walmart)
 
 **A production-grade, serverless data pipeline that ingests, unifies, and matches competitor product catalogs — delivering real-time pricing intelligence for retail businesses.**
