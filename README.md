@@ -132,8 +132,8 @@ The `dashboard.py` Streamlit application provides an interactive, executive-frie
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd ecommerce_data_lake
+git clone https://github.com/sikene3/Ecommerce-Dashboard.git
+cd Ecommerce-Dashboard
 ```
 
 ### Step 2: Create a Virtual Environment

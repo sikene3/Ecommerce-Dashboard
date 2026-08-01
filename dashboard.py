@@ -129,6 +129,13 @@ def load_gold_data(bucket: str, prefix: str = GOLD_PREFIX) -> pd.DataFrame | Non
 # ---------------------------------------------------------------------------
 # Load data
 # ---------------------------------------------------------------------------
+if not SILVER_BUCKET_NAME:
+    st.error(
+        "SILVER_BUCKET_NAME is not configured. Set it in the environment or "
+        "in a local .env file before starting the dashboard."
+    )
+    st.stop()
+
 df = load_gold_data(SILVER_BUCKET_NAME)
 
 # ---------------------------------------------------------------------------
